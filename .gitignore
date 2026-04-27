@@ -1,0 +1,16 @@
+
+# Node.js dependencies
+functions/node_modules/
+
+# Local env files
+.env
+
+# VSCode settings
+.vscode/
+
+# Test images and local assets
+pictures/
+
+# System files
+.DS_Store
+Thumbs.db
